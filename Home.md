@@ -1,3 +1,5 @@
+REQUISITOS FUNCIONAIS
+
 - Senha com criptografia (no primeiro acesso o usuario deverá escolher uma senha própria). Sem senha o acesso é negado (para alterar a senha só dentro do programa)
 	- Alterar senha (usuário deve estar logado)
 - Armazenar dados de entrada e saida com categoria, valor, data e descrição.
