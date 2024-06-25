@@ -32,6 +32,6 @@ DOCUMENTAÇÃO
 - Diagrama de casos de uso referentes ao requisito
 - Descrição de cada caso de uso como um requisito funcional (utilizar apenas o formulário padrão)
 - Diagrama de classes e respectivo dicionário de dados
-- Descrição dos requisitos não funcionaiS
+- Descrição dos requisitos não funcionais
 - Diagrama de sequência de todos os requisitos
 - Dicionário de dados
