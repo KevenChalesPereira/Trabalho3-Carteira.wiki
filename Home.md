@@ -22,3 +22,16 @@ REQUISITOS NÃO FUNCIONAIS
 - Interface visual agradavél de de facíl uso.
 - Deverá executar no lab B.
 - O programa tem q possuir um executálvel e uma forma de instalação.
+
+-------------------------------------------------------------------------------------------------------------------
+
+DOCUMENTAÇÃO
+
+-Objetivos e motivação;
+-Diagrama de implantação;
+-Diagrama de casos de uso referentes ao requisito;
+-Descrição de cada caso de uso como um requisito funcional (utilizar apenas o formulário padrão);
+-Diagrama de classes e respectivo dicionário de dados;
+-Descrição dos requisitos não funcionais;
+-Diagrama de sequência de todos os requisitos;
+-Dicionário de dados.
