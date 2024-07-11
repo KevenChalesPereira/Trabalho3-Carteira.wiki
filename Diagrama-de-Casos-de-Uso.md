@@ -10,4 +10,4 @@ Esta aplicação será utilizada por uma única pessoa, sendo ela nosso ator no 
 A aplicação deve exigir uma senha para entrada, caso seja o primeiro acesso a senha deverá ser cadastrada no momento; todas outras funcionalidades do sistema são dependentes deste caso de uso. [detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso-:-Entrar-na-aplica%C3%A7%C3%A3o)
 - ## Visualizar entradas e saídas.
 O sistema deverá mostrar as entradas e saídas referentes ao dia, podendo ser o atual ou um escolhido pelo usuário.
-[detalhes](Caso-de-Uso-:-Vizualizar-entradas-e-)
+[detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso-:-Visualizar-entradas-e-sa%C3%ADdas)
