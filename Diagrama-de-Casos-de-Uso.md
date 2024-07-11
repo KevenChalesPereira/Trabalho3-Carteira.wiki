@@ -1,0 +1,13 @@
+Diagramas de caso de uso representam as ações que um usuário pode realizar em devida aplicação; esse tipo de diagrama é necessário para que as possamos analisar a maneira que o software será desenvolvido, quais serão os requisitos de desenvolvimento, além de que este diagrama nos ajuda a prevenir falhas entre usuário - aplicação. Veja a imagem:
+
+![image](https://github.com/user-attachments/assets/c6f115fa-674d-4e9c-9f5c-23960512dd83)
+
+Esta aplicação será utilizada por uma única pessoa, sendo ela nosso ator no caso de uso a cima.
+
+# Casos de uso
+
+- ## Entrar na aplicação.
+A aplicação deve exigir uma senha para entrada, caso seja o primeiro acesso a senha deverá ser cadastrada no momento; todas outras funcionalidades do sistema são dependentes deste caso de uso. [detalhes]()
+- ## Visualizar entradas e saídas.
+O sistema deverá mostrar as entradas e saídas referentes ao dia, podendo ser o atual ou um escolhido pelo usuário.
+(de)
