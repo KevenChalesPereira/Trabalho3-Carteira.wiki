@@ -1,6 +1,6 @@
 Este caso de uso ocorre sempre que a tela principal está visível.
 
-Para maiores informações sobre o requisito, consulte o *requisito da senha*
+Descrição do (requisito)[https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/RF03-%E2%80%90-Tela-Principal]
 
 ## Autores
 Usuário
