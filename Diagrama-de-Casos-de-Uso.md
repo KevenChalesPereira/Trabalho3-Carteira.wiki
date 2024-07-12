@@ -11,3 +11,5 @@ A aplicação deve exigir uma senha para entrada, caso seja o primeiro acesso a 
 - ## Visualizar entradas e saídas.
 O sistema deverá mostrar as entradas e saídas referentes ao dia, podendo ser o atual ou um escolhido pelo usuário.
 [detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso-:-Visualizar-entradas-e-sa%C3%ADdas)
+- ## Alterar senha.
+O sistema deverá permitir a mudança de senha.[detalhes]()
