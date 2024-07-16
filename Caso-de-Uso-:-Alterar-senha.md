@@ -2,11 +2,11 @@ Este caso de uso ocorre quando o usuário deseja alterar sua senha.
 
 Para maiores informações sobre o requisito, consulte o *alterar senha*
 
-Autores
+## Autores
 Usuário
 
-Pré-condição
+## Pré-condição
 O sistema deve ter sido iniciado e o usuário deverá estar autenticado.
 
-Pós-condição
+## Pós-condição
 *to do*.
