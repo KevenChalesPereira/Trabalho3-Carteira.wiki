@@ -13,3 +13,9 @@ O sistema deverá mostrar as entradas e saídas referentes ao dia, podendo ser o
 [detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso-:-Visualizar-entradas-e-sa%C3%ADdas)
 - ## Alterar senha.
 O sistema deverá permitir a mudança de senha.[detalhes]()
+- ## Registrar entradas
+O usuário informa valores de ganhos ou depósitos do dia no sistema. [detalhes]()
+- ## Registrar saídas 
+O usuário informa valores de retiradas ou saques do dia no sistema. [detalhes]()
+- ## Gerar relatórios
+O sistema deverá permitir que o usuário gere relatórios de todas movimentações, podendo variar entre dias, meses e anos, também podendo separar por categorias de movimentações.
