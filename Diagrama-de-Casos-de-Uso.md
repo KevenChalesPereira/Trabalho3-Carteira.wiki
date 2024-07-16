@@ -18,4 +18,4 @@ O usuário informa valores de ganhos ou depósitos do dia no sistema. [detalhes]
 - ## Registrar saídas 
 O usuário informa valores de retiradas ou saques do dia no sistema. [detalhes]()
 - ## Gerar relatórios
-O sistema deverá permitir que o usuário gere relatórios de todas movimentações, podendo variar entre dias, meses e anos, também podendo separar por categorias de movimentações.
+O sistema deverá permitir que o usuário gere relatórios de todas movimentações, podendo variar entre dias, meses e anos, também podendo separar por categorias de movimentações.[detalhes]()
