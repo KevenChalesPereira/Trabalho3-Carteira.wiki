@@ -1,4 +1,4 @@
-Este caso de uso ocorre sempre que a tela principal está visível.
+Este caso de uso ocorre quando o usuário selecionar um botão.
 
 Consulte o detalhamento do requisito [aqui](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/RF03-%E2%80%90-Tela-Principal)
 
