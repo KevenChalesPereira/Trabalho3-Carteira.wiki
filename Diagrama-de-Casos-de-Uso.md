@@ -9,15 +9,15 @@ Esta aplicação será utilizada por uma única pessoa, sendo ela nosso ator no 
 - ## Entrar na aplicação.
 A aplicação deve exigir uma senha para entrada, caso seja o primeiro acesso a senha deverá ser cadastrada no momento; todas outras funcionalidades do sistema são dependentes deste caso de uso. [detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso-:-Entrar-na-aplica%C3%A7%C3%A3o)
 - ## Visualizar entradas e saídas.
-O sistema deverá mostrar as entradas e saídas referentes ao dia, podendo ser o atual ou um escolhido pelo usuário.
+O sistema deverá mostrar as entradas e saídas referentes ao dia, podendo ser o atual ou um escolhido pelo usuário. 
 [detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso-:-Visualizar-entradas-e-sa%C3%ADdas)
 - ## Alterar senha.
-O sistema deverá permitir a mudança de senha.[detalhes]()
+O sistema deverá permitir a mudança de senha. [detalhes]()
 - ## Registrar entradas e saídas
 O usuário informa valores de ganhos ou depósitos do dia no sistema. [detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso%3A-Registrar-entradas-e-sa%C3%ADdas/)
 - ## Gerar relatórios
-O sistema deverá permitir que o usuário gere relatórios de todas movimentações, podendo variar entre dias, meses e anos, também podendo separar por categorias de movimentações.[detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso:-Gerar-relat%C3%B3rios)
+O sistema deverá permitir que o usuário gere relatórios de todas movimentações, podendo variar entre dias, meses e anos, também podendo separar por categorias de movimentações. [detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso:-Gerar-relat%C3%B3rios)
 - ## Editar entradas e saídas.
-O sistema deverá permitir que o usuário edite movimentações.[detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso:-Editar-movimenta%C3%A7%C3%B5es)
+O sistema deverá permitir que o usuário edite movimentações. [detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso:-Editar-movimenta%C3%A7%C3%B5es)
 - ## Excluir entradas e saídas.
-O sistema deverá permitir que o usuário exclua movimentações.[detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso:-Excluir-movimenta%C3%A7%C3%B5es)
+O sistema deverá permitir que o usuário exclua movimentações. [detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso:-Excluir-movimenta%C3%A7%C3%B5es)
