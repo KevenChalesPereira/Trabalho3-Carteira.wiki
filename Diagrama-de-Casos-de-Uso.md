@@ -1,6 +1,6 @@
 Diagramas de caso de uso representam as ações que um usuário pode realizar em devida aplicação; esse tipo de diagrama é necessário para que as possamos analisar a maneira que o software será desenvolvido, quais serão os requisitos de desenvolvimento, além de que este diagrama nos ajuda a prevenir falhas entre usuário - aplicação. Veja a imagem:
 
-![image](https://github.com/user-attachments/assets/c6f115fa-674d-4e9c-9f5c-23960512dd83)
+![image](https://github.com/user-attachments/assets/72c0a429-2474-4998-8d91-64b470a61ae0)
 
 Esta aplicação será utilizada por uma única pessoa, sendo ela nosso ator no caso de uso a cima.
 
@@ -13,9 +13,7 @@ O sistema deverá mostrar as entradas e saídas referentes ao dia, podendo ser o
 [detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso-:-Visualizar-entradas-e-sa%C3%ADdas)
 - ## Alterar senha.
 O sistema deverá permitir a mudança de senha.[detalhes]()
-- ## Registrar entradas
+- ## Registrar entradas e saídas
 O usuário informa valores de ganhos ou depósitos do dia no sistema. [detalhes]()
-- ## Registrar saídas 
-O usuário informa valores de retiradas ou saques do dia no sistema. [detalhes]()
 - ## Gerar relatórios
 O sistema deverá permitir que o usuário gere relatórios de todas movimentações, podendo variar entre dias, meses e anos, também podendo separar por categorias de movimentações.[detalhes]()
