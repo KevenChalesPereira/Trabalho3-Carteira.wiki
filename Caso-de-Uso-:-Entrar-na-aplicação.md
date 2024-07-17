@@ -6,7 +6,7 @@ Para maiores informações sobre o requisito, consulte o *requisito da senha*
 Usuário
 
 ## Pré-condição
-O sistema deve ter sido iniciado.
+Nenhuma.
 
 ## Pós-condição
 O sistema verifica se a senha digitada coincide com a senha salva, caso sim executa a aplicação, caso não informa ao usuário.
