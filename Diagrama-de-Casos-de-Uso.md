@@ -18,4 +18,6 @@ O usuário informa valores de ganhos ou depósitos do dia no sistema. [detalhes]
 - ## Gerar relatórios
 O sistema deverá permitir que o usuário gere relatórios de todas movimentações, podendo variar entre dias, meses e anos, também podendo separar por categorias de movimentações.[detalhes]()
 - ## Editar entradas e saídas.
-O sistema deverá permitir que o usuário edite as movimentações feitas anteriormente.[detalhes]()
+O sistema deverá permitir que o usuário edite movimentações.[detalhes]()
+- ## Excluir entradas e saídas.
+O sistema deverá permitir que o usuário exclua movimentações.[detalhes]()
