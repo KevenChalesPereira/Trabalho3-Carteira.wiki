@@ -16,8 +16,8 @@ O sistema deverá permitir a mudança de senha.[detalhes]()
 - ## Registrar entradas e saídas
 O usuário informa valores de ganhos ou depósitos do dia no sistema. [detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso%3A-Registrar-entradas-e-sa%C3%ADdas/)
 - ## Gerar relatórios
-O sistema deverá permitir que o usuário gere relatórios de todas movimentações, podendo variar entre dias, meses e anos, também podendo separar por categorias de movimentações.[detalhes]()
+O sistema deverá permitir que o usuário gere relatórios de todas movimentações, podendo variar entre dias, meses e anos, também podendo separar por categorias de movimentações.[detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso:-Gerar-relat%C3%B3rios)
 - ## Editar entradas e saídas.
-O sistema deverá permitir que o usuário edite movimentações.[detalhes]()
+O sistema deverá permitir que o usuário edite movimentações.[detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso:-Editar-movimenta%C3%A7%C3%B5es)
 - ## Excluir entradas e saídas.
-O sistema deverá permitir que o usuário exclua movimentações.[detalhes]()
+O sistema deverá permitir que o usuário exclua movimentações.[detalhes](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/Caso-de-Uso:-Excluir-movimenta%C3%A7%C3%B5es)
