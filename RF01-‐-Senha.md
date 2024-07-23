@@ -1,4 +1,4 @@
-| RF03                                               | Senha                                     |
+| RF01                                               | Senha                                     |
 |----------------------------------------------------|------------------------------------------------------------|
 | **Descrição**                                      | Para que o usuário utiliza o sistema é necessário que ele acesse com uma senha definida por ele mesmo, a senha possui criptografia em SHA256 e fica armazenada no banco de dados em forma de string.                                               |
 | **Origem**                                         | Quando o sistema é iniciado. |
