@@ -1,6 +1,6 @@
 Este caso de uso ocorre quando o usuário deseja alterar sua senha.
 
-Para maiores informações sobre o requisito, consulte o [alterar senha](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/RF01.2-%E2%80%90-Alterar-Senha)
+Para maiores informações sobre o requisito, consulte o requisito [alterar senha](https://github.com/KevenChalesPereira/Trabalho3-Carteira/wiki/RF01.2-%E2%80%90-Alterar-Senha)
 
 ## Autores
 Usuário
