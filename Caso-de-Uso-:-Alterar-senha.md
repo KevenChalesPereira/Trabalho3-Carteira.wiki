@@ -9,4 +9,4 @@ Usuário
 O sistema deve ter sido iniciado e o usuário deverá estar autenticado.
 
 ## Pós-condição
-*to do*.
+Se as informações solicitadas estiverem corretas, será exibido a mensagem de confirmação de alteração de senha, se as informações não corresponderem será exibido a mensagem de erro especificando qula parte está incorreta.
