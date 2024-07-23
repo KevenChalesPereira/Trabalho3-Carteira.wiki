@@ -1,6 +1,6 @@
 Este é o primeiro e principal caso de uso do sistema, ele será executado sempre que o usuário abrir a aplicação.
 
-Para maiores informações sobre o requisito, consulte o *requisito da senha*
+Para maiores informações sobre o requisito, consulte o requisito da [senha]
 
 ## Autores
 Usuário
