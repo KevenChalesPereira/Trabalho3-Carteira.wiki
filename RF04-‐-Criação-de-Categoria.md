@@ -11,3 +11,6 @@
 | **Efeitos colaterais**                             |Nenhum|
 
 
+
+![Criar Categoria](https://github.com/user-attachments/assets/93ed653d-16ab-4495-9fbd-993d97ee6c59)
+
